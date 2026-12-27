@@ -23,6 +23,18 @@ LocalShield позволяет выбрать, какой язык и часов
 - Для отдельных сайтов можно включить русский язык и московское время.
 - Время можно сверять с Cloudflare или корректировать вручную.
 
+### Установка и включение расширения
+
+**Mac**
+1. Откройте DMG, перетащите LocalShield в «Программы» и запустите его оттуда.
+2. В Safari откройте **Safari → Настройки → Расширения** и поставьте флажок рядом с LocalShield.
+
+**iPhone и iPad**
+1. Подпишите приложение и расширение Safari, затем установите подписанный IPA на устройство.
+2. Откройте **Настройки → Приложения → Safari → Расширения → LocalShield** и включите расширение.
+
+Разрешите LocalShield доступ к нужным сайтам. Для частных окон включите доступ отдельно.
+
 ## English
 
 LocalShield lets you choose which language and time zone websites see in Safari. Your device settings stay the same.
@@ -30,3 +42,15 @@ LocalShield lets you choose which language and time zone websites see in Safari.
 - Pick a region or let LocalShield detect it from your IP address.
 - Use Russian and Moscow time for selected sites.
 - Sync with Cloudflare or adjust the time manually.
+
+### Install and enable the extension
+
+**Mac**
+1. Open the DMG, drag LocalShield to Applications, then launch it from there.
+2. In Safari, go to **Safari → Settings → Extensions** and select the checkbox next to LocalShield.
+
+**iPhone and iPad**
+1. Sign the app and its Safari extension, then install the signed IPA on your device.
+2. Go to **Settings → Apps → Safari → Extensions → LocalShield** and turn on the extension.
+
+Allow LocalShield to access the sites you choose. For Private Browsing, enable access separately.
