@@ -33,6 +33,8 @@ LocalShield позволяет выбрать, какой язык и часов
 1. Подпишите приложение и расширение Safari, затем установите подписанный IPA на устройство.
 2. Откройте **Настройки → Приложения → Safari → Расширения → LocalShield** и включите расширение.
 
+На iPad нажмите «Все настройки» в панели LocalShield, чтобы открыть настройки в отдельной вкладке.
+
 Разрешите LocalShield доступ к нужным сайтам. Для частных окон включите доступ отдельно.
 
 ## English
@@ -52,5 +54,7 @@ LocalShield lets you choose which language and time zone websites see in Safari.
 **iPhone and iPad**
 1. Sign the app and its Safari extension, then install the signed IPA on your device.
 2. Go to **Settings → Apps → Safari → Extensions → LocalShield** and turn on the extension.
+
+On iPad, tap **All settings** in the LocalShield panel to open settings in a separate tab.
 
 Allow LocalShield to access the sites you choose. For Private Browsing, enable access separately.
