@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  Перед установкой IPA самостоятельно подпишите приложение и расширение Safari.<br>
-  Before installing the IPA, sign the app and its Safari extension yourself.
+  IPA без подписи. AltStore Classic может подписать приложение и расширение Safari при установке.<br>
+  The IPA is unsigned. AltStore Classic can sign the app and its Safari extension during installation.
 </p>
 
 ## Русский
@@ -29,9 +29,14 @@ LocalShield позволяет выбрать, какой язык и часов
 1. Откройте DMG, перетащите LocalShield в «Программы» и запустите его оттуда.
 2. В Safari откройте **Safari → Настройки → Расширения** и поставьте флажок рядом с LocalShield.
 
-**iPhone и iPad**
-1. Подпишите приложение и расширение Safari, затем установите подписанный IPA на устройство.
-2. Откройте **Настройки → Приложения → Safari → Расширения → LocalShield** и включите расширение.
+**iPhone и iPad · AltStore Classic**
+1. Скачайте IPA по кнопке выше и сохраните его в «Файлы».
+2. В AltStore Classic откройте **My Apps**, нажмите **+** и выберите IPA.
+3. Если появится запрос, выберите **Keep App Extensions**. Иначе LocalShield установится без расширения Safari.
+
+Если подписываете IPA другим способом, подпишите и приложение, и расширение Safari, затем установите IPA.
+
+Откройте **Настройки → Приложения → Safari → Расширения → LocalShield** и включите расширение.
 
 На iPad нажмите «Все настройки» в панели LocalShield, чтобы открыть настройки в отдельной вкладке.
 
@@ -51,9 +56,14 @@ LocalShield lets you choose which language and time zone websites see in Safari.
 1. Open the DMG, drag LocalShield to Applications, then launch it from there.
 2. In Safari, go to **Safari → Settings → Extensions** and select the checkbox next to LocalShield.
 
-**iPhone and iPad**
-1. Sign the app and its Safari extension, then install the signed IPA on your device.
-2. Go to **Settings → Apps → Safari → Extensions → LocalShield** and turn on the extension.
+**iPhone and iPad · AltStore Classic**
+1. Download the IPA using the button above and save it to Files.
+2. In AltStore Classic, open **My Apps**, tap **+**, and select the IPA.
+3. If prompted, choose **Keep App Extensions**. Otherwise, LocalShield will install without its Safari extension.
+
+If you use another signing tool, sign both the app and its Safari extension before installing the IPA.
+
+Go to **Settings → Apps → Safari → Extensions → LocalShield** and turn on the extension.
 
 On iPad, tap **All settings** in the LocalShield panel to open settings in a separate tab.
 
